@@ -1,36 +1,59 @@
-![Two cats sharing a sunlit coding desk overlooking the countryside](Meadow.gif)
+![A coding desk overlooking the countryside with two cats](Meadow.gif)
 
-<div align="center">
+<h1 align="center">Hi, I’m Neharika Rajendran</h1>
+<p align="center"><strong>Computer Science & Engineering · MIT-ADT University · Class of 2027</strong></p>
+<p align="center"><img src="typing.gif" width="540" alt="Computer vision, generative AI and data science"></p>
 
-# Hi, I’m Neharika Rajendran
+<img align="right" width="22%" src="desk.gif" alt="A ginger cat keeping watch over a laptop">
 
-**Computer Science & Engineering · MIT School of Computing · Class of 2027**
+### About me
 
-[Explore my code](#explore-my-code) &nbsp; · &nbsp; [Research plans](#from-flowers-to-farms) &nbsp; · &nbsp; [Design](#design)
+I’ve worked on both sides of image generation. I trained a conditional GAN to generate flowers, and I worked with a team on a CNN to detect manipulated images.
 
-</div>
+I also designed a fitness app in Figma as part of my UI/UX certification. I like being involved in how an application works and how it feels to use.
 
-I like working with images from both sides of the screen. I’ve trained a model to generate flowers, worked with a team to detect manipulated images and designed a fitness app in Figma.
+<br clear="all">
+
+![Swaying meadow grass](grass.gif)
+
+### Tech stack & tools
+
+![Python, Java, C, JavaScript, MySQL, MongoDB, PyTorch, TensorFlow, React, Figma, Docker and Git](https://skillicons.dev/icons?i=python,java,c,js,mysql,mongodb,pytorch,tensorflow,react,figma,docker,git&perline=12)
+
+**Languages & databases**  
+Python · Java · C · JavaScript · SQL · MySQL · MongoDB
+
+**Data analysis & visualisation**  
+NumPy · Pandas · Matplotlib · Power BI
+
+**Machine learning & computer vision**  
+Scikit-learn · TensorFlow · PyTorch · OpenCV · CUDA
+
+**Web & design**  
+HTML · CSS · React · Node.js · Figma
+
+**Development tools**  
+Git · GitHub · VS Code · Google Colab · Docker · Postman
+
+![Swaying meadow grass](grass.gif)
+
+<img align="right" width="15%" src="sprout.gif" alt="A seedling growing in a terracotta pot">
+
+### What I’m exploring
+
+**Can synthetic leaf images help a model catch rare crop diseases?**
+
+Some of the flowers my GAN generated had blurry petals. That detail matters even more when a tiny spot on a leaf could be a sign of disease. For my next project, I plan to compare a conditional GAN and a diffusion model, then test how well a ResNet trained with their images recognises diseases in real leaves.
+
+**Course in progress** · Data Science & AI Masters 2026 – From Python To Gen AI
+
+<br clear="all">
 
 ### Explore my code
 
-| Repository | What you’ll find |
-| :--- | :--- |
-| [CUDA image processing ↗](https://github.com/Nehax2/cuda-image-processing) | A GPU implementation of a 3 × 3 blur for batches of RGB images. |
-| [GPU Tic-Tac-Toe ↗](https://github.com/Nehax2/gpu-tic-tac-toe) | Two computer players using different strategies to choose moves with CUDA kernels. |
+- [CUDA image processing](https://github.com/Nehax2/cuda-image-processing) — Applying a 3 × 3 blur to batches of RGB images on the GPU.
+- [GPU Tic-Tac-Toe](https://github.com/Nehax2/gpu-tic-tac-toe) — Pitting two move-selection strategies against each other using CUDA kernels.
 
-### From flowers to farms
+<p align="center"><a href="mailto:neharika.rajendran@gmail.com"><strong>neharika.rajendran@gmail.com</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Nehax2?tab=repositories">All repositories ↗</a></p>
 
-**Can synthetic leaf images help a model recognise rare crop diseases?**
-
-I trained a conditional GAN on Oxford Flowers 102 to generate 64 × 64 flower images. Some samples looked soft around the petals. That made me wonder how much fine detail a generated image preserves, especially when a small spot on a leaf could be a sign of disease.
-
-For my next project, I plan to compare a conditional GAN and a diffusion model. I’ll test whether adding their images to a ResNet training set helps it catch more cases of each disease on real, unseen leaves.
-
-### Design
-
-For my UI/UX certification, I designed a fitness app in Figma. One design question I’d like to carry into my AI work is how to show a prediction clearly when the model is uncertain.
-
-**Code** &nbsp; Python · Java · C · SQL · CUDA  
-**Tools** &nbsp; Google Colab · MySQL · Power BI · Figma  
-**Currently studying** &nbsp; Data Science & AI Masters 2026 – From Python To Gen AI
+![A black cat crossing the meadow at sunset](sunset.gif)
