@@ -6,33 +6,50 @@
 
 <img align="right" width="22%" src="desk.gif" alt="A ginger cat keeping watch over a laptop">
 
-### About me
+### About Me
 
-I’m drawn to computer vision and generative AI because I’m curious about the details a model picks up in an image. What makes a flower recognisable? Which details give away an edited photo?
+I'm a Computer Science undergraduate with a strong interest in Artificial Intelligence, Machine Learning and Data Science. I'm especially fascinated by how machines learn from data, interpret visual information and generate new content.
 
-That curiosity carries over to UI/UX design. I enjoy figuring out what someone needs to see first and how to make the next step feel obvious.
+Alongside my technical interests, I enjoy UI/UX design and the creative process of turning ideas into intuitive digital experiences. I find myself drawn to problems that require both analytical thinking and creativity.
 
 <br clear="all">
 
+### Areas of Expertise
+
+`Generative AI` · `Machine Learning` · `Computer Vision` · `Data Analysis` · `UI/UX Design`
+
 ![Swaying meadow grass](grass.gif)
 
-### Tech stack & tools
+### Languages & Tools
 
-![Python, Java, C, JavaScript, MySQL, MongoDB, PyTorch, TensorFlow, React, Figma, Docker and Git](https://skillicons.dev/icons?i=python,java,c,js,mysql,mongodb,pytorch,tensorflow,react,figma,docker,git&perline=12)
+**Languages & databases**
 
-**Languages & databases**  
+<img src="https://skillicons.dev/icons?i=python,java,c,js,mysql,mongodb" height="38" alt="Languages & databases">
+
 Python · Java · C · JavaScript · SQL · MySQL · MongoDB
 
-**Data analysis & visualisation**  
+**Data analysis & visualisation**
+
+<img src="https://cdn.simpleicons.org/numpy/77B9DD" width="38" alt="NumPy"> <img src="https://cdn.simpleicons.org/pandas/AC95E5" width="38" alt="Pandas">
+
 NumPy · Pandas · Matplotlib · Power BI
 
-**Machine learning & computer vision**  
+**Machine learning & computer vision**
+
+<img src="https://skillicons.dev/icons?i=scikitlearn,tensorflow,pytorch,opencv" height="38" alt="Machine learning & computer vision">
+
 Scikit-learn · TensorFlow · PyTorch · OpenCV · CUDA
 
-**Web & design**  
+**Web & design**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,figma" height="38" alt="Web & design">
+
 HTML · CSS · React · Node.js · Figma
 
-**Development tools**  
+**Development tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman" height="38" alt="Development tools">
+
 Git · GitHub · VS Code · Google Colab · Docker · Postman
 
 ![Swaying meadow grass](grass.gif)
