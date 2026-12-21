@@ -8,9 +8,9 @@
 
 ### About me
 
-I’ve worked on both sides of image generation. I trained a conditional GAN to generate flowers, and I worked with a team on a CNN to detect manipulated images.
+I’m drawn to computer vision and generative AI because I’m curious about the details a model picks up in an image. What makes a flower recognisable? Which details give away an edited photo?
 
-I also designed a fitness app in Figma as part of my UI/UX certification. I like being involved in how an application works and how it feels to use.
+That curiosity carries over to UI/UX design. I enjoy figuring out what someone needs to see first and how to make the next step feel obvious.
 
 <br clear="all">
 
@@ -37,23 +37,27 @@ Git · GitHub · VS Code · Google Colab · Docker · Postman
 
 ![Swaying meadow grass](grass.gif)
 
+### Featured projects
+
+| Project | What I did |
+| --- | --- |
+| **Flower image generator** | Trained a conditional GAN on Oxford Flowers 102 to generate 64 × 64 images from flower labels. |
+| **Deepfake detection** | Worked with a team on a CNN to distinguish real and manipulated images. |
+| **Fitness app** | Designed a mobile prototype in Figma for my UI/UX certification. |
+| [**CUDA image processing**](https://github.com/Nehax2/cuda-image-processing) | Applied a 3 × 3 blur to batches of RGB images on the GPU. |
+
 <img align="right" width="15%" src="sprout.gif" alt="A seedling growing in a terracotta pot">
 
-### What I’m exploring
+### Planned research
 
 **Can synthetic leaf images help a model catch rare crop diseases?**
 
 Some of the flowers my GAN generated had blurry petals. That detail matters even more when a tiny spot on a leaf could be a sign of disease. For my next project, I plan to compare a conditional GAN and a diffusion model, then test how well a ResNet trained with their images recognises diseases in real leaves.
 
-**Course in progress** · Data Science & AI Masters 2026 – From Python To Gen AI
-
 <br clear="all">
 
-### Explore my code
+### Connect with me
 
-- [CUDA image processing](https://github.com/Nehax2/cuda-image-processing) — Applying a 3 × 3 blur to batches of RGB images on the GPU.
-- [GPU Tic-Tac-Toe](https://github.com/Nehax2/gpu-tic-tac-toe) — Pitting two move-selection strategies against each other using CUDA kernels.
-
-<p align="center"><a href="mailto:neharika.rajendran@gmail.com"><strong>neharika.rajendran@gmail.com</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Nehax2?tab=repositories">All repositories ↗</a></p>
+[neharika.rajendran@gmail.com](mailto:neharika.rajendran@gmail.com)
 
 ![A black cat crossing the meadow at sunset](sunset.gif)
