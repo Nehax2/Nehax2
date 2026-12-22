@@ -1,6 +1,6 @@
 ![A coding desk overlooking the countryside with two cats](Meadow.gif)
 
-<h1 align="center">Hi, I’m Neharika Rajendran</h1>
+<h1 align="center">Hi, I’m Neharika</h1>
 <p align="center"><strong>Computer Science & Engineering · MIT-ADT University · Class of 2027</strong></p>
 <p align="center"><img src="typing.gif" width="540" alt="Computer vision, generative AI and data science"></p>
 
